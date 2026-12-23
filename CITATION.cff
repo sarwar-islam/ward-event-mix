@@ -8,6 +8,7 @@ authors:
     given-names: "Sarwar"
     affiliation: "Department of Information and Communication Technology, Comilla University, Bangladesh"
 version: "1.0.0"
+doi: 10.5281/zenodo.25566686
 license: MIT
 repository-code: "https://github.com/sarwar-islam/ward-event-mix"
 keywords:
