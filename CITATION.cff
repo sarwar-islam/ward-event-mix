@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Same endpoint, different events: code and aggregate results for outcome-mix standardised evaluation of ward deterioration models"
+abstract: "Analysis code, frozen protocol and aggregate results for a study of how the mix of ICU transfers and deaths affects the evaluation of ward deterioration models in two hospitals. Contains no patient-level data. The models are test cases and are not for clinical use."
+authors:
+  - family-names: "Islam"
+    given-names: "Sarwar"
+    affiliation: "Department of Information and Communication Technology, Comilla University, Bangladesh"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/sarwar-islam/ward-event-mix"
+keywords:
+  - clinical deterioration
+  - early warning score
+  - composite endpoint
+  - external validation
+  - calibration

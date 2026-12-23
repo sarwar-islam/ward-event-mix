@@ -2,7 +2,7 @@
 
 Code and aggregate results for the paper "Same endpoint, different events: outcome-mix standardised evaluation of ward deterioration models in two hospitals".
 
-[Authors, paper link and archived version (DOI) to be added.]
+Author: Sarwar Islam, Department of Information and Communication Technology, Comilla University, Bangladesh. [Paper link and archived version (DOI) to be added.]
 
 **This repository contains no patient-level data.** The models are test cases for a study of evaluation methods and are not for clinical use.
 
