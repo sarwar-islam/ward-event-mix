@@ -66,4 +66,4 @@ An AI assistant (Claude, Anthropic) wrote and tested this code. The Methods sect
 
 ## Licence
 
-[To be chosen by the authors. Add a `LICENSE` file.] The licence covers the code only. The datasets keep their own licences.
+MIT, see `LICENSE`. The licence covers the code only. The datasets keep their own licences.
