@@ -1,0 +1,5 @@
+scores,event_rate,auprc,auprc_icu,auprc_death_only,sensitivity,flagged,alerts_per_true_alert
+"Barcelona, NEWS2",0.00431,0.0691,0.0006,0.0767,0.837,0.445,123.5
+"Barcelona, vitals and labs",0.00431,0.2785,0.0009,0.314,0.8,0.113,32.8
+"Barcelona, MIMIC-IV model",0.00438,0.0214,0.0006,0.0224,0.8,0.483,137.8
+"MIMIC-IV, own model",0.01166,0.0386,0.02,0.0482,0.8,0.578,62.0

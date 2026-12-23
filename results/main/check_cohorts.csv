@@ -1,0 +1,6 @@
+cohort,subset,landmarks,stays,patients,icu_stays,death_stays,icu_share_stays,icu_share_landmarks
+Barcelona,all landmarks,"513,649","21,756","17,215",102,677,0.131,0.120
+Barcelona,vital sign in prior 24 h,"504,793","21,714","17,186",102,661,0.134,0.124
+MIMIC-IV,all landmarks,"5,683,252","448,317","175,425","20,807","3,903",0.842,0.838
+MIMIC-IV,no care limit before landmark,"5,129,332","421,859","169,731","19,110",319,0.984,0.986
+MIMIC-IV,likely planned transfers removed,"5,663,520","446,033","175,336","13,402","3,903",0.774,0.769

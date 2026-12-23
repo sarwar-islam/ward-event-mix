@@ -1,0 +1,4 @@
+scores,overall,icu,death,event_free_landmarks_flagged,icu_type_specific,death_type_specific,flagged_type_specific
+"Barcelona, vitals and labs",0.902 (0.833 to 0.954),0.498 (0.218 to 0.735),0.965 (0.925 to 0.991),0.168 (0.087 to 0.258),0.910 (0.692 to 1.000),0.999 (0.990 to 1.000),0.618 (0.415 to 0.809)
+"Barcelona, MIMIC-IV model",0.902 (0.833 to 0.955),0.818 (0.625 to 0.974),0.914 (0.854 to 0.961),0.633 (0.531 to 0.695),0.910 (0.711 to 1.000),0.945 (0.890 to 0.994),0.719 (0.607 to 0.922)
+"MIMIC-IV, own model",0.900 (0.889 to 0.912),0.889 (0.877 to 0.902),0.957 (0.946 to 0.969),0.658 (0.643 to 0.674),0.900 (0.888 to 0.912),0.963 (0.952 to 0.974),0.681 (0.665 to 0.696)

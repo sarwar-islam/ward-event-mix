@@ -1,0 +1,19 @@
+scores,outcome,stage,observed_over_expected,intercept_slope_fixed,slope
+"Barcelona, vitals and labs",composite,before,1.084,0.102,1.001
+"Barcelona, vitals and labs",composite,after recalibration,1.0,-0.0,0.999
+"Barcelona, vitals and labs",icu,before,1.081,0.08,0.306
+"Barcelona, vitals and labs",icu,after recalibration,0.996,-0.004,0.816
+"Barcelona, vitals and labs",death_only,before,1.084,0.099,1.101
+"Barcelona, vitals and labs",death_only,after recalibration,1.0,0.0,0.999
+"Barcelona, MIMIC-IV model",composite,before,0.296,-1.256,0.933
+"Barcelona, MIMIC-IV model",composite,after recalibration,0.998,-0.002,0.995
+"Barcelona, MIMIC-IV model",icu,before,0.295,-1.226,0.25
+"Barcelona, MIMIC-IV model",icu,after recalibration,0.997,-0.004,0.454
+"Barcelona, MIMIC-IV model",death_only,before,0.296,-1.25,1.012
+"Barcelona, MIMIC-IV model",death_only,after recalibration,0.998,-0.002,0.992
+"MIMIC-IV, own model",composite,before,0.997,-0.003,1.006
+"MIMIC-IV, own model",composite,after recalibration,1.0,-0.0,0.999
+"MIMIC-IV, own model",icu,before,0.997,-0.003,0.791
+"MIMIC-IV, own model",icu,after recalibration,1.0,-0.0,0.999
+"MIMIC-IV, own model",death_only,before,0.997,-0.003,1.753
+"MIMIC-IV, own model",death_only,after recalibration,0.999,-0.001,0.999

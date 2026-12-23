@@ -1,0 +1,7 @@
+cohort,outcome,leukocytes,hemoglobin,creatinine,potassium,care_limit
+Barcelona,none,85.7%,85.7%,85.3%,84.9%,-
+Barcelona,icu,83.0%,83.0%,81.9%,80.4%,-
+Barcelona,death_only,86.0%,86.0%,86.3%,86.0%,-
+MIMIC-IV,none,97.4%,97.5%,97.4%,97.3%,9.6%
+MIMIC-IV,icu,98.5%,98.5%,98.5%,98.5%,8.9%
+MIMIC-IV,death_only,80.4%,80.4%,80.5%,79.9%,93.2%

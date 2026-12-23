@@ -1,0 +1,4 @@
+outcome,landmarks,median_readings_in_24h,median_hours_since_reading,vital_sign_in_prior_8h
+none,"502,619",22.0,2.8,89.7%
+icu,270,20.0,2.5,86.7%
+death_only,"1,904",18.0,3.5,79.6%

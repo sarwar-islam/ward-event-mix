@@ -1,0 +1,10 @@
+# never commit patient data
+*.csv.gz
+*.parquet
+*.csv
+!results/**/*.csv
+data/
+test/data/
+test/out*/
+.ipynb_checkpoints/
+__pycache__/
